@@ -18,33 +18,33 @@ Hearthborn создан на основе оригинального (vanilla) �
 
 ### 🎛️ Интерфейс и управление
 
-- [**Переработанный интерфейс**](https://jagy2014.github.io/hearthborn/ru/features/interface/) - классическое меню 4×4 или боковое меню, перемещаемые панели инструментов, привязка окон, зеркальное расположение элементов интерфейса и компактный режим.
-- [**Переработанный поиск действий**](https://jagy2014.github.io/hearthborn/ru/features/action-search/) - избранное, история, сведения о рецептах и поиск по ингредиентам.
-- [**Небо**](https://jagy2014.github.io/hearthborn/ru/features/sky/) - день и ночь, нарисованные видеокартой: солнце, фазы луны, облака и звёзды.
+- [**Переработанный интерфейс**](https://docs.hafengo.com/ru/features/interface/) - классическое меню 4×4 или боковое меню, перемещаемые панели инструментов, привязка окон, зеркальное расположение элементов интерфейса и компактный режим.
+- [**Переработанный поиск действий**](https://docs.hafengo.com/ru/features/action-search/) - избранное, история, сведения о рецептах и поиск по ингредиентам.
+- [**Небо**](https://docs.hafengo.com/ru/features/sky/) - день и ночь, нарисованные видеокартой: солнце, фазы луны, облака и звёзды.
 
 ### ⚙️ Производство и управление
 
-- [**Журнал качества**](https://jagy2014.github.io/hearthborn/ru/features/quality-roster/) - запись качества объектов и отображение известных значений на планах.
-- [**Журнал животных (Cattle Roster)**](https://jagy2014.github.io/hearthborn/ru/features/cattle-roster/) - обновлённый интерфейс учёта животных и автоматическое удаление забитых животных.
-- [**Планировщик деревни и владений**](https://jagy2014.github.io/hearthborn/ru/features/claim-plan/) - автоматическое нанесение обнаруженных построек на план, названия областей, измерение клеток, экспорт и импорт планов.
-- [**Помощник сыровара**](https://jagy2014.github.io/hearthborn/ru/features/cheese/) - стадии созревания сыров, подписи на стеллажах и схема развития сыров.
-- [**Автоматические таймеры**](https://jagy2014.github.io/hearthborn/ru/features/timers/) - таймеры производства, сыров, осадных сооружений, владений и ручные таймеры.
-- [**Отображение складов и производства**](https://jagy2014.github.io/hearthborn/ru/features/storage/) - содержимое шкафов, распознавание складируемых материалов и подписи объектов.
-- [**Автоматизация и Xtensions**](https://jagy2014.github.io/hearthborn/ru/features/scripts/) - вспомогательные команды для топлива, производственных станций, растений, животных и других повторяющихся задач.
+- [**Журнал качества**](https://docs.hafengo.com/ru/features/quality-roster/) - запись качества объектов и отображение известных значений на планах.
+- [**Журнал животных (Cattle Roster)**](https://docs.hafengo.com/ru/features/cattle-roster/) - обновлённый интерфейс учёта животных и автоматическое удаление забитых животных.
+- [**Планировщик деревни и владений**](https://docs.hafengo.com/ru/features/claim-plan/) - автоматическое нанесение обнаруженных построек на план, названия областей, измерение клеток, экспорт и импорт планов.
+- [**Помощник сыровара**](https://docs.hafengo.com/ru/features/cheese/) - стадии созревания сыров, подписи на стеллажах и схема развития сыров.
+- [**Автоматические таймеры**](https://docs.hafengo.com/ru/features/timers/) - таймеры производства, сыров, осадных сооружений, владений и ручные таймеры.
+- [**Отображение складов и производства**](https://docs.hafengo.com/ru/features/storage/) - содержимое шкафов, распознавание складируемых материалов и подписи объектов.
+- [**Автоматизация и Xtensions**](https://docs.hafengo.com/ru/features/scripts/) - вспомогательные команды для топлива, производственных станций, растений, животных и других повторяющихся задач.
 
 ### 🗺️ Навигация и исследование
 
-- [**Улучшенный поиск пути**](https://jagy2014.github.io/hearthborn/ru/features/pathfinding/) - включён по умолчанию, с дополнительной возможностью навигации верхом.
-- [**Карта в отдельном окне**](https://jagy2014.github.io/hearthborn/ru/features/map-window/) - живая карта в собственном окне, которое можно перенести на второй монитор.
-- [**Карта и экспорт**](https://jagy2014.github.io/hearthborn/ru/features/mapping/) - перенос карт между клиентами, экспорт изображений и отдельных тайлов.
-- [**Маршрут сессии**](https://jagy2014.github.io/hearthborn/ru/features/session-trail/) - отображение маршрута текущей сессии без его записи на диск.
-- [**Значки и настройки карты**](https://jagy2014.github.io/hearthborn/ru/features/map-icons/) - дополнительные значки, звуки животных и переработанные элементы управления картой.
-- [**Триангуляция метеоритов**](https://jagy2014.github.io/hearthborn/ru/features/meteorite/) - определение примерной области падения метеорита по наблюдениям Star Gaze.
+- [**Улучшенный поиск пути**](https://docs.hafengo.com/ru/features/pathfinding/) - включён по умолчанию, с дополнительной возможностью навигации верхом.
+- [**Карта в отдельном окне**](https://docs.hafengo.com/ru/features/map-window/) - живая карта в собственном окне, которое можно перенести на второй монитор.
+- [**Карта и экспорт**](https://docs.hafengo.com/ru/features/mapping/) - перенос карт между клиентами, экспорт изображений и отдельных тайлов.
+- [**Маршрут сессии**](https://docs.hafengo.com/ru/features/session-trail/) - отображение маршрута текущей сессии без его записи на диск.
+- [**Значки и настройки карты**](https://docs.hafengo.com/ru/features/map-icons/) - дополнительные значки, звуки животных и переработанные элементы управления картой.
+- [**Триангуляция метеоритов**](https://docs.hafengo.com/ru/features/meteorite/) - определение примерной области падения метеорита по наблюдениям Star Gaze.
 
 ### ⛏️ Шахты и бой
 
-- [**Переосмысленный «Сапёр»**](https://jagy2014.github.io/hearthborn/ru/features/mining-safety/) - отметки клеток пещеры, изучение подсказок от пыли и настройки безопасности шахт.
-- [**Помощь в бою**](https://jagy2014.github.io/hearthborn/ru/features/combat/) - автоматизация боя с животными и компактный боевой интерфейс.
+- [**Переосмысленный «Сапёр»**](https://docs.hafengo.com/ru/features/mining-safety/) - отметки клеток пещеры, изучение подсказок от пыли и настройки безопасности шахт.
+- [**Помощь в бою**](https://docs.hafengo.com/ru/features/combat/) - автоматизация боя с животными и компактный боевой интерфейс.
 
 ## Начало работы {#getting-started}
 
@@ -57,7 +57,7 @@ Hearthborn - неофициальный пользовательский кли�
 
 Лаунчер сам не обновляется: когда выходит новый, он один раз сообщает об этом, а кнопка **Новый лаунчер…** открывает страницу загрузки. Версии клиента и данные игры лежат отдельно (`%LOCALAPPDATA%\Hearthborn` в Windows, `~/Library/Application Support/Hearthborn` в macOS, `~/.local/share/hearthborn` в Linux) и сохраняются при замене лаунчера.
 
-Чтобы познакомиться с доступными возможностями и управлением, начните с [руководства по интерфейсу](https://jagy2014.github.io/hearthborn/ru/features/interface/) и [руководства по автоматизации](https://jagy2014.github.io/hearthborn/ru/features/scripts/).
+Чтобы познакомиться с доступными возможностями и управлением, начните с [руководства по интерфейсу](https://docs.hafengo.com/ru/features/interface/) и [руководства по автоматизации](https://docs.hafengo.com/ru/features/scripts/).
 
 ## Документация {#documentation}
 
@@ -83,14 +83,14 @@ Hearthborn - независимый проект на основе клиент�
 
 Краткий обзор интерфейса и инструментов Hearthborn. Нажмите на название функции, чтобы открыть подробное руководство.
 
-| [Настраиваемый интерфейс](https://jagy2014.github.io/hearthborn/ru/features/interface/) | [Планировщик деревни и владений](https://jagy2014.github.io/hearthborn/ru/features/claim-plan/) |
+| [Настраиваемый интерфейс](https://docs.hafengo.com/ru/features/interface/) | [Планировщик деревни и владений](https://docs.hafengo.com/ru/features/claim-plan/) |
 | --- | --- |
 | ![Настраиваемый интерфейс Hearthborn](images/widgets.png) | ![Планировщик деревни](images/claim%20plan.png) |
-| [Журнал качества](https://jagy2014.github.io/hearthborn/ru/features/quality-roster/) | [Значки и настройки карты](https://jagy2014.github.io/hearthborn/ru/features/map-icons/) |
+| [Журнал качества](https://docs.hafengo.com/ru/features/quality-roster/) | [Значки и настройки карты](https://docs.hafengo.com/ru/features/map-icons/) |
 | ![Журнал качества](images/quality%20raster.png) | ![Инструменты карты](images/map-settings.png) |
-| [Сыроварение](https://jagy2014.github.io/hearthborn/ru/features/cheese/) | [Автоматизация и Xtensions](https://jagy2014.github.io/hearthborn/ru/features/scripts/) |
+| [Сыроварение](https://docs.hafengo.com/ru/features/cheese/) | [Автоматизация и Xtensions](https://docs.hafengo.com/ru/features/scripts/) |
 | ![Схема производства сыров](images/cheese.png) | ![Меню Xtensions](images/xtensions%20menu.png) |
-| [Созревание сыров на стеллажах](https://jagy2014.github.io/hearthborn/ru/features/cheese/) | [Содержимое шкафов](https://jagy2014.github.io/hearthborn/ru/features/storage/) |
+| [Созревание сыров на стеллажах](https://docs.hafengo.com/ru/features/cheese/) | [Содержимое шкафов](https://docs.hafengo.com/ru/features/storage/) |
 | ![Сырные стеллажи и стадии созревания](images/cheese%202.png) | ![Значки предметов над шкафами](images/cupboard-info.jpg) |
-| [Небо днём и ночью](https://jagy2014.github.io/hearthborn/ru/features/sky/) | [Луна и звёзды](https://jagy2014.github.io/hearthborn/ru/features/sky/) |
+| [Небо днём и ночью](https://docs.hafengo.com/ru/features/sky/) | [Луна и звёзды](https://docs.hafengo.com/ru/features/sky/) |
 | ![Ночное небо с полной луной](images/sky.png) | ![Луна в другой фазе](images/sky%202.png) |

@@ -6,7 +6,7 @@
 
 *Customize your interface. Simplify production. Explore with better tools.*
 
-[**Documentation**](https://jagy2014.github.io/hearthborn/) · [**Русская документация**](https://jagy2014.github.io/hearthborn/ru/) · [**Support development**](https://buymeacoffee.com/hearthborn_client)
+[**Documentation**](https://docs.hafengo.com/) · [**Русская документация**](https://docs.hafengo.com/ru/) · [**Support development**](https://buymeacoffee.com/hearthborn_client)
 
 </div>
 
@@ -21,7 +21,7 @@ Hearthborn builds on the original Haven & Hearth client to make everyday gamepla
 - **Navigation & exploration:** Improved pathfinding, the map in a separate window for a second monitor, mapping tools, claim planning, and meteorite triangulation.
 - **Mining & combat:** Mining safety tools and combat assistance.
 
-See the **[complete feature documentation](https://jagy2014.github.io/hearthborn/)** for detailed descriptions and screenshots.
+See the **[complete feature documentation](https://docs.hafengo.com/)** for detailed descriptions and screenshots.
 
 ## Download and install
 
@@ -56,7 +56,7 @@ Logs are in `game/logs/client.log` and `launcher.log` inside that folder; includ
 
 ## Documentation
 
-Full guides and interface information are available on the **[Hearthborn documentation website](https://jagy2014.github.io/hearthborn/)** in English and Russian.
+Full guides and interface information are available on the **[Hearthborn documentation website](https://docs.hafengo.com/)** in English and Russian.
 
 **Languages:** English and Russian (approximately 98% of the client translated into Russian)  
 **Technology:** Java 22 / Apache Ant
@@ -79,4 +79,4 @@ Hearthborn is an independent, unofficial project based on the Haven & Hearth cli
 
 ## Screenshots
 
-For interface screenshots, feature demonstrations, and illustrated guides, visit the **[documentation website](https://jagy2014.github.io/hearthborn/#screenshots)**.
+For interface screenshots, feature demonstrations, and illustrated guides, visit the **[documentation website](https://docs.hafengo.com/#screenshots)**.
