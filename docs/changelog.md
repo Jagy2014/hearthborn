@@ -1,6 +1,35 @@
 # Changelog
 
-All notable changes to **Hearthborn Client** are listed here, newest first.
+All notable changes to **HafenGo** are listed here, newest first.
+
+## v1.4.0
+
+**Hearthborn is now HafenGo.** The client has a new Workshop image and login subtitle. Installation and data directories keep their existing names, so existing settings and plugin configuration carry over.
+
+### Map and exploration
+
+- The minimap expands in place. The expanded map has a shared frame around its view and marker list. On the minimap, **Markers** opens a movable, resizable window that remembers its position and size. The map toolbar uses readable icons and a green ring for active layers.
+- Map terrain stays visible where possible while a new zoom level loads. Imported imagery loads separately from ordinary terrain. Map panning no longer sends character movement clicks, and terrain tooltips stay stable as you move the pointer.
+- Incomplete map index entries can be rebuilt from the saved segment. Charted world borders remain visible after relogging. The map records both personal and village boundaries independently of the claim journal.
+- Added optional ocean depth colors and controls for importing and publishing explored terrain, Thingwalls and provinces.
+- The marker list groups Thingwalls and quest givers. Selecting a result shows its marker on the map. A detached list restores its contents, position and size after relogging.
+
+### Scouts and fields
+
+- Scout on foot, follow the shore or a compass heading, explore shallows with or without sampling, or follow either of the two ocean edges. Ocean voyages show elapsed time, surveyed terrain and speed.
+- Ocean scouts detect repeated loops and look for a safe way to resume the selected edge. Saved scout trails keep their starting points. Land and ocean scouting can log out after an automatic stop if the option is enabled. Pressing Stop, Escape or taking over manually leaves your character logged in.
+- Queue several saved fields for harvesting or full harvest-and-sow cycles. Paused jobs can be resumed after relogging. The field card shows queued and paused work and highlights the field, seed storage and unloading areas.
+- The field action opens the card for the field you are standing on. From outside a field it opens the full list, where paused jobs and the queue remain accessible.
+- After sowing, matching seeds can be transferred in bulk to a barrel in the seed storage area when crop and quality match to two decimal places. A full cupboard or blocked route can pause the task so you can continue it later.
+
+### Interface and fixes
+
+- **Flat terrain** reduces displayed elevation and retains low cliff ledges. Individual radius toggles support beehives, troughs, mound beds and mine supports. Choose rings or highlighted tiles. Placement previews show a circle.
+- Native stacking, item quality, tracking, swimming and criminal acts are synchronized with the client controls. Auto-drink can use carried vessels without an equipped toolbelt.
+- Timers, building numbers and saved data for cupboards, stockpiles and cave levels are separated by world.
+- Production stations get a number after you use or explicitly save them. The quality journal adds an All tab, search, a location filter and a button to show each saved location on the map.
+- Server spawn choices, including login at your Hearth Fire, are visible during loading. The pending **Burying the Dead** quest is selected at login unless you have already chosen another quest.
+- Updated Russian translations for quest objectives, dungeon entrances, container contents, terrain and system messages. Hold Space to see the identified material or type of a stockpile. Exterior labels for barrels, demijohns and cisterns use the Russian content names.
 
 ## v1.3.0
 
