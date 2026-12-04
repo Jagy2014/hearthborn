@@ -18,8 +18,8 @@ def normalize(repository):
     prefix = 'https://github.com/'
     if value.lower().startswith(prefix):
         value = value[len(prefix):]
-    if value and not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]{0,38}/hearthborn(?:-client)?', value):
-        raise ValueError('Repository must be ACCOUNT/hearthborn')
+    if value and not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]{0,38}/(?i:hafengo|hearthborn(?:-client)?)', value):
+        raise ValueError('Repository must be ACCOUNT/HafenGo or ACCOUNT/hearthborn')
     return value
 
 
@@ -51,7 +51,7 @@ def build(repository, jdk, output, native=False):
         subprocess.run([str(jdk / 'bin' / ('jar' + exe)), '--create', '--file', str(jar), '--main-class', 'hearthborn.launcher.Launcher', '-C', str(classes), '.'], check=True)
         if native:
             shutil.copy2(jar, app_input)
-            name = 'Hearthborn'
+            name = 'HafenGo'
             image = output / (name + '.app' if platform.system() == 'Darwin' else name)
             if image.exists():
                 raise FileExistsError(f'Native application already exists: {image}; choose an empty output directory')
@@ -59,7 +59,7 @@ def build(repository, jdk, output, native=False):
             if platform.system() == 'Linux':
                 icon = ROOT / 'assets/icons/app/hearthborn.png'
             subprocess.run([str(jdk / 'bin' / ('jpackage' + exe)), '--type', 'app-image', '--name', name,
-                            '--app-version', launcher, '--vendor', 'Hearthborn', '--icon', str(icon), '--input', str(app_input),
+                            '--app-version', launcher, '--vendor', 'HafenGo', '--icon', str(icon), '--input', str(app_input),
                             '--java-options', '--enable-native-access=ALL-UNNAMED', '--main-jar', jar.name, '--main-class', 'hearthborn.launcher.Launcher', '--dest', str(output),
                             '--add-modules', 'ALL-MODULE-PATH', '--jlink-options', '--strip-debug --no-header-files --no-man-pages'], check=True)
             # The bundled java executable is needed to start the downloaded game.
@@ -82,7 +82,7 @@ def build(repository, jdk, output, native=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--repository', default='Jagy2014/hearthborn', help='GitHub repository that publishes the client')
+    parser.add_argument('--repository', default='Jagy2014/HafenGo', help='GitHub repository that publishes the client')
     parser.add_argument('--jdk', type=Path, default=Path(os.environ.get('JAVA_HOME', '')))
     parser.add_argument('--output', type=Path, default=ROOT / 'output/launcher')
     parser.add_argument('--native', action='store_true', help='Bundle Java into an application for this OS/CPU')

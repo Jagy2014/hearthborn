@@ -41,8 +41,8 @@ public final class Updater {
         this.home = home.toAbsolutePath().normalize();
         this.testTransport = testTransport;
     }
-    /** Public client releases: https://github.com/Jagy2014/hearthborn/ */
-    public static final String PUBLIC = "Jagy2014/hearthborn";
+    /** Public client releases: https://github.com/Jagy2014/HafenGo/ */
+    public static final String PUBLIC = "Jagy2014/HafenGo";
     /**
      * Developer check against a release folder served on this computer ({@code -Dhearthborn.local-repository}).
      * Only plain HTTP to 127.0.0.1 is accepted, so nothing here can reach another machine.
@@ -58,8 +58,8 @@ public final class Updater {
         while (value.endsWith("/")) value = value.substring(0, value.length() - 1);
         String prefix = "https://github.com/";
         if (value.regionMatches(true, 0, prefix, 0, prefix.length())) value = value.substring(prefix.length());
-        if (!value.matches("[A-Za-z0-9][A-Za-z0-9-]{0,38}/hearthborn(-client)?"))
-            throw new IllegalArgumentException("Set a GitHub repository: ACCOUNT/hearthborn");
+        if (!value.matches("[A-Za-z0-9][A-Za-z0-9-]{0,38}/(?i:hafengo|hearthborn(?:-client)?)"))
+            throw new IllegalArgumentException("Set a GitHub repository: ACCOUNT/HafenGo or ACCOUNT/hearthborn");
         return URI.create("https://github.com/" + value + "/");
     }
     static void token(String token) {
@@ -356,7 +356,7 @@ public final class Updater {
         Path java = Path.of(System.getProperty("java.home"), "bin", windows ? "java.exe" : "java");
         List<String> command = new ArrayList<>(List.of(java.toString(), "-Xms512m", "-Xmx2048m", "--enable-native-access=ALL-UNNAMED",
                 "-Dsun.java2d.uiScale.enabled=false", "-Dhaven.prefspec=hearthborn-client",
-                "-Dhearthborn.data.directory=" + home.resolve("game/data"), "-XX:ErrorFile=" + home.resolve("game/logs/jvm-crash-%p.log")));
+                "-XX:ErrorFile=" + home.resolve("game/logs/jvm-crash-%p.log")));
         if (System.getProperty("os.name").toLowerCase(Locale.ROOT).contains("mac")) {
             command.add("-Dhaven.toolkit=cgl");
             command.addAll(appleSiliconFlags());

@@ -9,7 +9,7 @@ import java.util.concurrent.*;
 
 /** Small standalone desktop launcher; network and installation work stays off the UI thread. */
 public final class Launcher {
-    private final JFrame frame = new JFrame("Hearthborn Client Launcher");
+    private final JFrame frame = new JFrame("HafenGo Launcher");
     private final JLabel status = new JLabel(" ");
     private final JProgressBar progress = new JProgressBar(0, 100);
     private final JLabel amount = new JLabel(" "); // under the bar: text painted on the bar overlaps it
@@ -36,7 +36,7 @@ public final class Launcher {
         JPanel content = new JPanel(new BorderLayout(0, 18)); content.setBorder(BorderFactory.createEmptyBorder(24, 24, 24, 24));
         // Two lines like the title of the login screen: the game, then the client.
         JLabel game = new JLabel("Haven & Hearth"); game.setFont(game.getFont().deriveFont(Font.BOLD, 26f));
-        JLabel client = new JLabel("Hearthborn Client Launcher"); client.setFont(client.getFont().deriveFont(Font.PLAIN, 16f));
+        JLabel client = new JLabel("HafenGo Launcher"); client.setFont(client.getFont().deriveFont(Font.PLAIN, 16f));
         JPanel names = new JPanel(); names.setLayout(new BoxLayout(names, BoxLayout.Y_AXIS)); names.setOpaque(false);
         game.setAlignmentX(Component.LEFT_ALIGNMENT); client.setAlignmentX(Component.LEFT_ALIGNMENT); names.add(game); names.add(client);
         JPanel title = new JPanel(new BorderLayout(16, 0)); title.setOpaque(false);
@@ -87,7 +87,7 @@ public final class Launcher {
                         + "\n" + tr("Installed: ", "Установлена: ") + installed.release().version();
                 while (true) {
                     int[] answer = {2};
-                    SwingUtilities.invokeAndWait(() -> answer[0] = JOptionPane.showOptionDialog(frame, message, "Hearthborn",
+                    SwingUtilities.invokeAndWait(() -> answer[0] = JOptionPane.showOptionDialog(frame, message, "HafenGo",
                             JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null,
                             new String[]{tr("Download update", "Скачать обновление"), tr("Play installed version", "Играть в установленную версию"),
                                     tr("Other version…", "Другая версия…"), tr("Cancel", "Отмена")}, null));
@@ -126,7 +126,7 @@ public final class Launcher {
                 + "\n" + tr("The launcher is not updated by itself: download it and replace the old one.",
                         "Лаунчер сам не обновляется: скачайте его и замените старый.");
         int[] answer = {1};
-        SwingUtilities.invokeAndWait(() -> answer[0] = JOptionPane.showOptionDialog(frame, message, "Hearthborn",
+        SwingUtilities.invokeAndWait(() -> answer[0] = JOptionPane.showOptionDialog(frame, message, "HafenGo",
                 JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null,
                 new String[]{tr("Open download page", "Открыть страницу загрузки"), tr("Later", "Позже")}, null));
         if (answer[0] == 0) openLauncherPage();
@@ -136,7 +136,7 @@ public final class Launcher {
     }
     private boolean yes(String message) throws Exception {
         boolean[] yes = {false};
-        SwingUtilities.invokeAndWait(() -> yes[0] = JOptionPane.showConfirmDialog(frame, message, "Hearthborn", JOptionPane.YES_NO_OPTION) == JOptionPane.YES_OPTION);
+        SwingUtilities.invokeAndWait(() -> yes[0] = JOptionPane.showConfirmDialog(frame, message, "HafenGo", JOptionPane.YES_NO_OPTION) == JOptionPane.YES_OPTION);
         return yes[0];
     }
     /**
@@ -197,21 +197,21 @@ public final class Launcher {
         try { found = updater.versions(); active = updater.installed(); }
         catch (IOException error) { log(error); found = java.util.List.of(); }
         if (found.size() < 2) {
-            JOptionPane.showMessageDialog(frame, tr("No other versions are installed.", "Других установленных версий нет."), "Hearthborn", JOptionPane.INFORMATION_MESSAGE);
+            JOptionPane.showMessageDialog(frame, tr("No other versions are installed.", "Других установленных версий нет."), "HafenGo", JOptionPane.INFORMATION_MESSAGE);
             return null;
         }
         final String current = active == null ? "" : active.release().version();
         record Option(Updater.Installed item, String label) { public String toString() { return label; } }
         Option[] options = found.stream().map(item -> new Option(item, item.release().version()
                 + (item.release().version().equals(current) ? tr("  (current)", "  (текущая)") : ""))).toArray(Option[]::new);
-        Object answer = JOptionPane.showInputDialog(frame, tr("Start this version:", "Запустить версию:"), "Hearthborn",
+        Object answer = JOptionPane.showInputDialog(frame, tr("Start this version:", "Запустить версию:"), "HafenGo",
                 JOptionPane.QUESTION_MESSAGE, null, options, options[0]);
         return answer == null ? null : ((Option) answer).item();
     }
     private void fail(Exception error) {
         progress.setIndeterminate(false); progress.setValue(0); amount.setText(" "); retry.setVisible(true); versions.setVisible(true);
-        status.setText(tr("Could not start Hearthborn.", "Не удалось запустить Hearthborn."));
-        JOptionPane.showMessageDialog(frame, error.getMessage(), "Hearthborn", JOptionPane.ERROR_MESSAGE);
+        status.setText(tr("Could not start HafenGo.", "Не удалось запустить HafenGo."));
+        JOptionPane.showMessageDialog(frame, error.getMessage(), "HafenGo", JOptionPane.ERROR_MESSAGE);
     }
     /** The game ended with an error code; the stack of the launcher itself says nothing about why. */
     private static final class ClientExit extends IOException { ClientExit(String message) { super(message); } }
@@ -282,7 +282,7 @@ public final class Launcher {
                 String local = System.getProperty("hearthborn.local-repository", "");
                 new Launcher(local.isBlank() ? new Updater(repository, home) : Updater.local(local, home), home);
             } catch (Exception error) {
-                JOptionPane.showMessageDialog(null, error.getMessage(), "Hearthborn Launcher", JOptionPane.ERROR_MESSAGE); System.exit(1);
+                JOptionPane.showMessageDialog(null, error.getMessage(), "HafenGo Launcher", JOptionPane.ERROR_MESSAGE); System.exit(1);
             }
         });
     }
